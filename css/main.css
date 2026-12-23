@@ -1,4 +1,0 @@
-@media (min-width: 901px) {
-  .hero .fig { height: calc(var(--tall) - 64px); margin-bottom: 64px; }
-  .hero .note { position: absolute; margin: 0; right: clamp(24px, 9vw, 130px); bottom: 20px; width: 380px; padding: 14px 22px; }
-}
