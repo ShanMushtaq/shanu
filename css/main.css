@@ -3,3 +3,37 @@
   .hero .fig { height: calc(var(--tall) - 64px); margin-bottom: 64px; }
   .hero .note { position: absolute; z-index: 2; margin: 0; right: clamp(24px, 9vw, 130px); bottom: 20px; width: 380px; padding: 14px 22px; }
 }
+
+
+
+.stage {
+  border-radius: 0;
+}
+
+.scene {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 100%);
+}
+
+@media (width <= 900px) {
+  .stage {
+    border-radius: 0;
+  }
+
+  .scene {
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      #000 18%,
+      #000 74%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      #000 18%,
+      #000 74%,
+      transparent 100%
+    );
+  }
+}
